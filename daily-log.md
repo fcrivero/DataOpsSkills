@@ -1,8 +1,8 @@
 # December List — Daily Activity & Todo Log
 
 **Owner:** Fernando Rivero  
-**Last updated:** 2026-12-07  
-**Next item number:** 18
+**Last updated:** 2026-12-14  
+**Next item number:** 19
 
 ## Rules
 
@@ -27,25 +27,26 @@
 1. ~~Work on FY27 Q1 SOX~~ — [DASB-11958](https://deept.atlassian.net/browse/DASB-11958)
 2. ~~Fill Opex initiatives~~ — [MS Thread: Kumari, Ritika — Request to fill the Opex…](https://teams.microsoft.com/l/message/19:4fc48b6a3b0d45939442bbd8db980469@thread.v2/1796208365839?context=%7B%22contextType%22%3A%22chat%22%7D) — [Google Sheets](https://docs.google.com/spreadsheets/d/17FfAABFBKrPNBiV_uvSABX9jycscA2a6tfhptU3EKGU/edit?usp=sharing)
 3. ~~Request DEV team for clarification on DBX ELSA Pipelines and Documentation~~ — [MS Thread: DBX / Disney - KDA Updates & Plan Sync Up v2](https://teams.microsoft.com/l/chat/19%3Ameeting_NTE1ZGJkNDEtYTkzYy00ZmM2LWJhNTMtYzhmZDUwMjFkYTM4%40thread.v2/conversations?context=%7B%22contextType%22%3A%22chat%22%7D) — [Confluence folder](https://disney-enterprise.atlassian.net/wiki/spaces/ADSO/folder/3220469467?atlOrigin=eyJpIjoiZmY2NjNkOWU5OTg4NDM4YWJhOGUxM2ZjNmRhNjY5YTQiLCJwIjoiYyJ9)
-4. **In progress** Follow up with Praveen on Monte Carlo standard and documentation — [Runbook](https://disney-enterprise.atlassian.net/wiki/spaces/adtargeting/pages/2948473708/Monte+Carlo+DQ+Alerts+Runbook) — [Confluence: Monitor Details](https://disney-enterprise.atlassian.net/wiki/spaces/adtargeting/pages/2908684289/ADM+Measurement+Monte+Carlo+DQ+Monitors+PM+Catalog) — [Monte Carlo Monitors: Measurement Domain](https://disneyap.getmontecarlo.com/monitors)
-5. **In progress** Schedule MSTR Oct ONE Update
-6. **In progress** Establish guidelines to approve DataOps Monitors in PRD
-7. Work on fleet engineering status report
-8. Coordinate with Deepthi Konda on the infrastructure request once the OAuth/Jira-admin prerequisites are ready
-9. Investigate the MSTR Lambda CI/CD options with Infra team
-10. Move DBX Incident Dashboard to shared space (out of personal folders)
-11. Schedule meeting with Arif to discuss MSTR container-based migration
-12. Schedule meeting with Riyaz and Praveen Alur to discuss MSTR container-based migration — [MS Teams thread: Alur, Praveen, +3](https://teams.microsoft.com/l/chat/19%3Aa5be0e28b2db4b89a4151d2e4513d953%40thread.v2/conversations?context=%7B%22contextType%22%3A%22chat%22%7D)
-13. Clarify from MSTR vendor effort and timeline for container-based migration
-14. Review [ADM Long-Run Alert Change Review — Segmentation and Targeting 2026-11-16](https://disney-enterprise.atlassian.net/wiki/spaces/adtargeting/pages/3209120557/ADM+Long-Run+Alert+Change+Review+Segmentation+and+Targeting+2026-11-16) and schedule a meeting with DataOps to go through proposed changes by ADM Audience Team — [MS Thread: Audience SLA threshold alignment](https://teams.microsoft.com/l/chat/19%3Ameeting_OWY0N2EwYTYtMDIyNC00MmFmLThhZWItNDJiMzQ4ZWE0NDMy%40thread.v2/conversations?context=%7B%22contextType%22%3A%22chat%22%7D)
-15. Schedule meeting with DEV team to discuss ADINC block inclusion in DataOps Agent — [MS Thread: Tolkach, Dmytro -ND](https://teams.microsoft.com/l/message/19:f3ddc54b0e2d4d69a16eb18f13a0223a@thread.v2/1796230898616?context=%7B%22contextType%22%3A%22chat%22%7D)
-16. Create and send action items regarding container version MSTR migration to Engineering vendor team
-17. Provide feedback on Dhanush interview
+4. ~~Schedule meeting with Riyaz and Praveen Alur to discuss MSTR container-based migration~~ — [MS Teams thread: Alur, Praveen, +3](https://teams.microsoft.com/l/chat/19%3Aa5be0e28b2db4b89a4151d2e4513d953%40thread.v2/conversations?context=%7B%22contextType%22%3A%22chat%22%7D)
+5. ~~Provide feedback on Dhanush interview~~
+6. **In progress** Follow up with Praveen on Monte Carlo standard and documentation — [Runbook](https://disney-enterprise.atlassian.net/wiki/spaces/adtargeting/pages/2948473708/Monte+Carlo+DQ+Alerts+Runbook) — [Confluence: Monitor Details](https://disney-enterprise.atlassian.net/wiki/spaces/adtargeting/pages/2908684289/ADM+Measurement+Monte+Carlo+DQ+Monitors+PM+Catalog) — [Monte Carlo Monitors: Measurement Domain](https://disneyap.getmontecarlo.com/monitors)
+7. **In progress** Schedule MSTR Oct ONE Update
+8. **In progress** Establish guidelines to approve DataOps Monitors in PRD
+9. Work on fleet engineering status report
+10. Coordinate with Deepthi Konda on the infrastructure request once the OAuth/Jira-admin prerequisites are ready
+11. Investigate the MSTR Lambda CI/CD options with Infra team
+12. Move DBX Incident Dashboard to shared space (out of personal folders)
+13. Schedule meeting with Arif to discuss MSTR container-based migration
+14. Clarify from MSTR vendor effort and timeline for container-based migration
+15. Review [ADM Long-Run Alert Change Review — Segmentation and Targeting 2026-11-16](https://disney-enterprise.atlassian.net/wiki/spaces/adtargeting/pages/3209120557/ADM+Long-Run+Alert+Change+Review+Segmentation+and+Targeting+2026-11-16) and schedule a meeting with DataOps to go through proposed changes by ADM Audience Team — [MS Thread: Audience SLA threshold alignment](https://teams.microsoft.com/l/chat/19%3Ameeting_OWY0N2EwYTYtMDIyNC00MmFmLThhZWItNDJiMzQ4ZWE0NDMy%40thread.v2/conversations?context=%7B%22contextType%22%3A%22chat%22%7D)
+16. Schedule meeting with DEV team to discuss ADINC block inclusion in DataOps Agent — [MS Thread: Tolkach, Dmytro -ND](https://teams.microsoft.com/l/message/19:f3ddc54b0e2d4d69a16eb18f13a0223a@thread.v2/1796230898616?context=%7B%22contextType%22%3A%22chat%22%7D)
+17. Create and send action items regarding container version MSTR migration to Engineering vendor team
+18. Add [ADIA-1904](https://deept.atlassian.net/browse/ADIA-1904) and [ADIA-1906](https://deept.atlassian.net/browse/ADIA-1906) to TRP [AD-30580](https://deept.atlassian.net/browse/AD-30580)
 
 ---
 
 ## Summary
 
-**Done:** 1, 2, 3  
-**In progress:** 4, 5, 6  
-**Open:** 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17
+**Done:** 1, 2, 3, 4, 5  
+**In progress:** 6, 7, 8  
+**Open:** 9, 10, 11, 12, 13, 14, 15, 16, 17, 18
