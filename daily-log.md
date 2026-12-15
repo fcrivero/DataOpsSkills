@@ -2,7 +2,7 @@
 
 **Owner:** Fernando Rivero  
 **Last updated:** 2026-12-14  
-**Next item number:** 21
+**Next item number:** 22
 
 ## Rules
 
@@ -44,6 +44,7 @@
 18. Add [ADIA-1904](https://deept.atlassian.net/browse/ADIA-1904) and [ADIA-1906](https://deept.atlassian.net/browse/ADIA-1906) to TRP [AD-30580](https://deept.atlassian.net/browse/AD-30580)
 19. Submit time off — [MyDisneyAssistant](https://teams.microsoft.com/l/chat/19%3A90c2c1dd-d813-4643-a8e5-f3aa635fc4ef_e39fb06d-9408-4992-b6aa-836756f802a7%40unq.gbl.spaces/conversations?context=%7B%22contextType%22%3A%22chat%22%7D)
 20. Create MS Teams for team members (Ayush Mathur, Sandeep G, Ankit Kabi, Angel Yadav, Rohit Sure…) — [MS Thread: Kumari, Ritika](https://teams.microsoft.com/l/message/19:meeting_YTQ0YjA5MjAtODA1NC00YjIzLTk4ZDgtM2M3MDA1ZTc0Mzgz@thread.v2/1797351673811?context=%7B%22contextType%22%3A%22chat%22%7D)
+21. Create new PR for ADINC RCA alert code move in Azure DevOps — [linear-adinc-norcanotifier repo](https://dev.azure.com/dtcise/LDE-ELSA/_git/linear-adinc-norcanotifier?path=%2Fsrc)
 
 ---
 
@@ -51,4 +52,4 @@
 
 **Done:** 1, 2, 3, 4, 5  
 **In progress:** 6, 7, 8  
-**Open:** 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+**Open:** 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
