@@ -2,7 +2,7 @@
 
 **Owner:** Fernando Rivero  
 **Last updated:** 2026-12-21  
-**Next item number:** 24
+**Next item number:** 25
 
 ## Rules
 
@@ -47,6 +47,7 @@
 21. Schedule meeting with DEV team to discuss ADINC block inclusion in DataOps Agent — [MS Thread: Tolkach, Dmytro -ND](https://teams.microsoft.com/l/message/19:f3ddc54b0e2d4d69a16eb18f13a0223a@thread.v2/1796230898616?context=%7B%22contextType%22%3A%22chat%22%7D)
 22. Create MS Teams for team members (Ayush Mathur, Sandeep G, Ankit Kabi, Angel Yadav, Rohit Sure…) — [MS Thread: Kumari, Ritika](https://teams.microsoft.com/l/message/19:meeting_YTQ0YjA5MjAtODA1NC00YjIzLTk4ZDgtM2M3MDA1ZTc0Mzgz@thread.v2/1797351673811?context=%7B%22contextType%22%3A%22chat%22%7D)
 23. Create a plan to decommission legacy MSTR tools — ref "EOL Legacy Tools Strategy" email (Dec 17, 2026)
+24. Get access to Selva's MCP — [OAuth authorize link](https://arbor.twdcgrid.com/oauth/authorize?response_type=code&client_id=adinfaigateway-e93bee&redirect_uri=https%3A%2F%2Fadinf-ai-gateway.us-west-2.twdcgrid.net%2Fcallback&scope=openid+profile+email&state=548f9c0f-b8a0-4bb3-b700-d57d7b60a6c6&prompt=login&code_challenge=DomwU2Bw9VM4ZWyuADrCFqS0ePMOVtcjRhWOoLZWpZo&code_challenge_method=S256)
 
 ---
 
@@ -54,4 +55,4 @@
 
 **Done:** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10  
 **In progress:** 11, 12, 13  
-**Open:** 14, 15, 16, 17, 18, 19, 20, 21, 22, 23
+**Open:** 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
